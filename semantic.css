@@ -1,0 +1,150 @@
+.header {
+    height: 55px;
+    width: 100%;
+    background-color: rgb(29, 32, 32);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 900px;
+}
+
+.navbar {
+    height: 45px;
+    width: 100%;
+    background-color: rgb(64, 88, 88);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+}
+
+.bannerImg {
+    height: 350px;
+    width: 100%;
+}
+
+.mainSection {
+    height: 400px;
+    width: 100%;
+    background-color: rgb(214, 200, 200);
+}
+
+.footer {
+    height: 200px;
+    width: 100%;
+    background-color: rgb(27, 23, 23);
+    color: white;
+}
+
+
+.left {
+    height: 55px;
+    width: 200px;
+    /* background-color: aqua; */
+    /* border: 2px solid rgb(255, 255, 255); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left img {
+    height: 45px;
+    width: 45px;
+}
+
+.right {
+    height: 55px;
+    width: 200px;
+    /* background-color: rgb(255, 255, 255); */
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+
+}
+
+.login {
+    height: 30px;
+    width: 60px;
+    background-color: bisque;
+    border-radius: 30px;
+}
+
+.cart {
+    height: 30px;
+    width: 60px;
+    background-color: burlywood;
+    border-radius: 30px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footerLink {
+    display: block;
+    text-decoration: none;
+    color: white;
+}
+
+.box {
+    height: 200px;
+    width: 30%;
+}
+
+.mainSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+}
+
+.section {
+    height: 350px;
+    width: 30%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+}
+
+.innerSection img {
+    height: 100px;
+    width: 150px;
+}
+
+.loginForm {
+    height: 300px;
+    width: 30%;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 150px auto;
+}
+
+.login a {
+    text-decoration: none;
+    color: black;
+}
+
+.registerForm {
+    height: 300px;
+    width: 30%;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 150px auto;
+}
